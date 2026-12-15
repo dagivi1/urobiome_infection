@@ -1,8 +1,8 @@
-# Title of the paper: supplementary code
+# Cross-study metagenomics analysis reveals distinct microbial signatures of urinary tract infections
 
 Code to reproduce the results and draft figures of:
 
-> Authors. *Title*. bioRxiv (2026). https://doi.org/10.64898/2026.06.17.732905
+> *Title*. bioRxiv (2026). https://doi.org/10.64898/2026.06.17.732905
 
 ## Abstract
 
