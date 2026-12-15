@@ -16,20 +16,23 @@ Urinary tract infections (UTIs) represent a major public health concern, increas
 4. Pangenome analysis, and virulence
 5. Figure generation
 
+## Repository structure
 
+```
 .
-├── 01_metagenome_processing/     # QC, assembly, binning (ATLAS)
-│   └── README.md                 # example commands + config
+├── 01_metagenome_processing/    # QC, assembly, binning (ATLAS)
+│   └── README.md                # example commands + config
 ├── 02_taxonomic_profiling/
-│   ├── reads/                    # MetaPhlAn profiles, urotype clustering
-│   ├── mags/                     # CAT/BAT/RAT, kMetaShot, GTDB-Tk
+│   ├── reads/                   # MetaPhlAn profiles, urotype clustering
+│   ├── mags/                    # CAT/BAT/RAT, kMetaShot, GTDB-Tk
 │   └── README.md
-├── 03_mag_characterization/      # phylogeny, pathogenicity, AMR
+├── 03_mag_characterization/     # phylogeny, pathogenicity, AMR
 │   └── README.md
-├── 04_pangenome_virulence/       # Panaroo, virulence factors
+├── 04_pangenome_virulence/      # Panaroo, virulence factors
 │   └── README.md
-├── 05_figures/                   # R code for each figure
+├── 05_figures/                  # R code for each figure
 │   ├── fig1.R
 │   └── ...
-├── envs/                         # conda environment files
+├── envs/                        # conda environment files
 └── README.md
+```
