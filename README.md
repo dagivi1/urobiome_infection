@@ -10,9 +10,26 @@ Urinary tract infections (UTIs) represent a major public health concern, increas
 
 ## Overview
 
-1. Metagenomic processing (QC, assembly, binning)
+1. Metagenomic processing (QC, assembly, binning(MAGs))
 2. Taxonomic profiling and analysis
-3. MAG taxonomy, phylogeny, Pathogenicity, virulence, and AMR prediction
-4. Pangenome analysis 
+3. MAG taxonomy, phylogeny, pathogenicity, and AMR prediction
+4. Pangenome analysis, and virulence
 5. Figure generation
 
+
+.
+├── 01_metagenome_processing/     # QC, assembly, binning (ATLAS)
+│   └── README.md                 # example commands + config
+├── 02_taxonomic_profiling/
+│   ├── reads/                    # MetaPhlAn profiles, urotype clustering
+│   ├── mags/                     # CAT/BAT/RAT, kMetaShot, GTDB-Tk
+│   └── README.md
+├── 03_mag_characterization/      # phylogeny, pathogenicity, AMR
+│   └── README.md
+├── 04_pangenome_virulence/       # Panaroo, virulence factors
+│   └── README.md
+├── 05_figures/                   # R code for each figure
+│   ├── fig1.R
+│   └── ...
+├── envs/                         # conda environment files
+└── README.md
